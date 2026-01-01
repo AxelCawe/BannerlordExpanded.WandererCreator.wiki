@@ -22,7 +22,7 @@ Welcome to the **Wanderer Creator**, a powerful tool designed to help you create
 
 To launch the Wanderer Creator:
 
-1.  Start **Mount & Blade II: Bannerlord** with the **BannerlordExpanded.WandererCreator** mod enabled.
+1.  Start **Mount & Blade II: Bannerlord** with the **Bannerlord Expanded - Wanderer Creator** mod enabled.
 2.  In the Main Menu, you will see a new button labeled **"Wanderer Creator"**.
 3.  Click this button to initialize the creator environment.
 
@@ -59,12 +59,13 @@ Templates allow you to create reusable sets of stats, equipment, and appearances
 Navigate to the **"Equipment Templates"** tab. Here you can define loadouts for Battle and Civilian outfits.
 
 1.  **Create a Template**: Click **"New Battle Template"** or **"New Civilian Template"** and give it a unique ID.
+[Insert Image - The Equipment Templates tab showing lists of Battle and Civilian templates]
+
 2.  **Edit In-Game**: Select your new template and click **"Edit Selected (In-Game)"**.
     *   This will open the actual Bannerlord Inventory screen.
     *   Equip the character with the items you want in this template.
     *   Click **Done** to save the loadout back to the tool.
-
-[Insert Image - The Equipment Templates tab showing lists of Battle and Civilian templates]
+    *   Click **Cancel** to revert changes and go back to the tool.
 
 [Insert Image - The In-Game Inventory screen being used to edit a template]
 
@@ -103,8 +104,9 @@ Now that you have your templates, you can create the actual characters. Navigate
 2.  **ID**: A unique internal ID for this character.
 3.  **Name**: The name that will appear in-game.
 4.  **Culture**: Select the character's culture (affects voice lines and background).
-5.  **Voice**: The voice persona for the character.
-6.  **Templates**: Use the **"Set..."** buttons to assign your previously created Skill, Trait, and Body templates.
+5.  **Default Group**: Helps the game to classify your wanderer. Infantry? Ranged? Cavalry?
+6.  **Templates**: Use the **"Set..."** buttons to assign Skill, Trait, and Body templates.
+    *   **Pro Tip**: You can conveniently create new reusable templates directly from these menus by selecting **"Create New Template"** in the popup dialog. Templates created will show up in the respective template tabs (eg. Skill Templates, Trait Templates etc.).
 
 [Insert Image - The Wanderers tab showing the "General & Appearance" sub-tab]
 
