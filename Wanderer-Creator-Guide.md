@@ -317,7 +317,8 @@ This shows the quickest way to see your creations in game using this mod's integ
 
 <img width="1716" height="250" alt="image" src="https://github.com/user-attachments/assets/26a78996-34f9-4119-b579-1034f65c6b95" />
 <br><br>
-> **Note:** If you hate using the console, you can open up the mod settings menu (MCM) and click on the *"Reveal Wanderers"* button instead.
+
+ > **Note:** If you hate using the console, you can open up the mod settings menu (MCM) and click on the *"Reveal Wanderers"* button instead.
 
 ---
 
