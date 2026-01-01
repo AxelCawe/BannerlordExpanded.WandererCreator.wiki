@@ -6,16 +6,19 @@ Welcome to the **Wanderer Creator**, a powerful tool designed to help you create
 1. [Getting Started](#getting-started)
 2. [Creating a Project](#creating-a-project)
 3. [Saving and Opening a Project](#saving-and-opening-a-project)
-3. [Managing Templates](#managing-templates)
+4. [Managing Templates](#managing-templates)
     - [Equipment Templates](#equipment-templates)
-    - [Skill & Trait Templates](#skill--trait-templates)
+    - [Skill Templates](#skill-templates)
+    - [Trait Templates](#trait-templates)
     - [Body Templates](#body-templates)
-4. [Creating Wanderers](#creating-wanderers)
+5. [Creating Wanderers](#creating-wanderers)
     - [General Info](#general-info)
     - [Assigning Equipment](#assigning-equipment)
     - [Writing Dialogs](#writing-dialogs)
-5. [Dependencies](#dependencies)
-6. [Exporting Your Mod](#exporting-your-mod)
+6. [Dependencies](#dependencies)
+7. [Exporting Your Mod](#exporting-your-mod)
+8. [Closing the Editor](#closing-the-editor)
+9. [Testing Your Mod](#testing-your-mod)
 
 ---
 
@@ -273,3 +276,49 @@ Once your project is ready:
 4.  After confirming your output directory, it will generate and open the exported mod folder that is named after your Module ID (which you defined in the **Project Info** tab).
 
 <img width="859" height="259" alt="image" src="https://github.com/user-attachments/assets/0060508a-a09e-49c7-ba8e-65561ceef894" />
+
+---
+
+## Closing the Editor
+
+Just click the X button on the Wanderer Creator tool. It will return you back to main menu.
+
+---
+
+## Testing Your Mod
+
+This shows the quickest way to see your creations in game using this mod's integration features.
+
+1.  Ensure you have a copy of your exported mod in your game's Modules folder. It should appear in your game launcher's load order. Also make sure it's enabled!
+<img width="881" height="588" alt="image" src="https://github.com/user-attachments/assets/198a5167-74ec-435d-ad3a-70b7ccc814aa" />
+<br>
+
+2.  Start any campaign (preferably Sandbox as it is the fastest). Quickly setup your character until you load into the world map.
+<img width="299" height="350" alt="image" src="https://github.com/user-attachments/assets/69eca608-1213-46e5-8dcc-38864a33f93e" />
+<br>
+
+3.  Open the game's console (alt + ~) via your keyboard.
+3.  Type in the console "wanderercreator.reveal_all_wanderers" and press (Enter) on your keyboard. This reveals all wanderers and their current location in-game to your encyclopedia.
+
+<img width="653" height="621" alt="image" src="https://github.com/user-attachments/assets/53328e3d-0cc9-416f-b965-b8da6ed483f4" />
+
+4.  Close the game's console (alt + ~) via your keyboard.
+5.  Open the game's encyclopedia by pressing (N) via your keyboard.
+6.  On the top right of the encyclopedia, search for your wanderers by name. 
+    * For example, if your wanderer name is "{FIRSTNAME} the new wanderer", you should search "the new wanderer".
+
+<img width="933" height="600" alt="image" src="https://github.com/user-attachments/assets/9f8ac7cd-852f-47d2-846e-a9f3bb4b23cc" />
+
+7.  Click on any wanderer from the search results. It should show the selected wanderer's location on the top right.
+
+<img width="956" height="600" alt="image" src="https://github.com/user-attachments/assets/b8b90ab6-61e2-44a4-8b0c-f6b6688ac7ab" />
+
+8.  Go to that location and speak to your creation! They should be in the tavern waiting for you.
+
+<img width="1716" height="250" alt="image" src="https://github.com/user-attachments/assets/26a78996-34f9-4119-b579-1034f65c6b95" />
+<br><br>
+> **Note:** If you hate using the console, you can open up the mod settings menu (MCM) and click on the *"Reveal Wanderers"* button instead.
+
+---
+
+That is all for my guide! Thanks for reading.
